@@ -1,6 +1,7 @@
 - [Aula 01 - Apresentação. Linguagem JavaSCript. Introdução](#aula-01---apresenta%c3%a7%c3%a3o-linguagem-javascript-introdu%c3%a7%c3%a3o)
 - [Aula 02 - Linguagem JavaScript: Variáveis e *scope*, tipos primitivos e objetos](#aula-02---linguagem-javascript-vari%c3%a1veis-e-scope-tipos-primitivos-e-objetos)
 - [Aula 03 - Linguagem JavaScript: _Arrays_ e Funções](#aula-03---linguagem-javascript-arrays-e-fun%c3%a7%c3%b5es)
+- [Aula 04 - Linguagem JavaScript: Invocação e `this` em funções](#aula-04---linguagem-javascript-invoca%c3%a7%c3%a3o-e-this-em-fun%c3%a7%c3%b5es)
 
 ---
 
@@ -117,4 +118,33 @@ _18-09-2019 (09:30/12h30 - G.0.13)_
 - [Data Structures: Chapter 4: Objects and Arrays](https://eloquentjavascript.net/04_data.html)
 
 ---
+
+# Aula 04 - Linguagem JavaScript: Invocação e `this` em funções
+
+_20-09-2019 (12:30/14h00 - G.0.08)_
+
+- Todas as funções recebem dois parâmetros implícitos: `this` e `arguments`
+- `arguments` é uma coleção com o mesmo comportamento de _array_ mas sem os seus métodos
+
+- 4 formas de chamar uma função:
+  1. Como uma função -- this igual ao objeto global ou `undefined` (se em modo `strict`)
+  2. Como um método -- this igual ao target e.g. `target.methodName()`
+  3. Como construtor -- this igual ao objeto criado e.g. `new funcName()`
+  4. Através dos métodos `function.apply()` ou `function.call()`
+
+- Função Construtora - Chamada realizada com o operador prefixo `new`
+  - O operador `new` altera o significado do `this` que refere o objeto criado;
+  - O construtor retorna implicitamente o novo objeto (`this`) a não ser que haja retorno explícito;
+  - Função Construtora --- tem uma propriedade explícita `prototype`;
+  - Utilização de `Function::call()` para chamar um construtor "base"
+- Modo `strict`
+
+---
+
+**Recursos**
+
+- [Código da aula](https://github.com/isel-leic-pi/PI-1920i-LI52D/commit/79a97d7b415a3f90967efd60c84c9fc9c073b2e7)
+- [Eloquent Java Script - Capítulo 6](https://eloquentjavascript.net/06_object.html)
+- [strict mode](http://devdocs.io/javascript/strict_mode)
+- [TPC 02](TPC#tpc-02)
 
