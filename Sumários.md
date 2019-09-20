@@ -1,5 +1,6 @@
 - [Aula 01 - Apresentação. Linguagem JavaSCript. Introdução](#aula-01---apresenta%c3%a7%c3%a3o-linguagem-javascript-introdu%c3%a7%c3%a3o)
 - [Aula 02 - Linguagem JavaScript: Variáveis e *scope*, tipos primitivos e objetos](#aula-02---linguagem-javascript-vari%c3%a1veis-e-scope-tipos-primitivos-e-objetos)
+- [Aula 03 - Linguagem JavaScript: _Arrays_ e Funções](#aula-03---linguagem-javascript-arrays-e-fun%c3%a7%c3%b5es)
 
 ---
 
@@ -79,3 +80,41 @@ _13-09-2019 (12:30/14h00 - G.0.08)_
 - [Data Structures: Chapter 4: Objects and Arrays](https://eloquentjavascript.net/04_data.html)
 
 ---
+
+# Aula 03 - Linguagem JavaScript: _Arrays_ e Funções
+
+_18-09-2019 (09:30/12h30 - G.0.13)_
+
+- _Arrays_
+  - Arrays literais: [“elem1”, , “elem2”] -- a posição 1 fica com o elemento undefined
+  - Crescem automaticamente, como List do Java ou .Net
+  - Não são tipificados, logo são heterogéneos.
+  - Os elementos são obtidos por uma chave numérica, ou em string, tal como para as outras propriedades
+  - A principal diferença para os objetos é que têm uma propriedade `length`.
+
+---
+
+- Funções
+  - As funções são declaradas como literais que criam um valor função. 3 formas:
+    - função sem nome - definição de função - e.g. `function () {}` (função anónima)
+    - função com nome - declaração de função - e.g. `function foo()` {}
+    - _arrow function_ e.g. `() => {}` (função anónima)
+  - Uma função tem uma propriedade `name` que guarda o nome declarado na função.
+  - Funções anónimas têm a propriedade `name` igual a _string_ vazia (`""`).
+  - O nome da variável que refere uma função != da propriedade name dessa função
+  - O número de argumentos, não tem que coincidir com o número de parâmetros
+  - *Scope* (visibilidade) de uma função e de um bloco.
+  - *Closure* de uma função:
+    - Criado um novo por cada invocação da função
+    - Pode ter um tempo de vida superior à execução dessa chamada à função, se ficarem acessíveis funções criadas nessa chamada
+
+---
+
+**Recursos**
+
+- [Código da aula](https://github.com/isel-leic-pi/PI-1920i-LI52D/commit/666dc6954966a7d95f4d1582d8e52e78937768f6)
+- [Eloquent Java Script - Capítulo 3](https://eloquentjavascript.net/03_functions.html)
+- [Data Structures: Chapter 4: Objects and Arrays](https://eloquentjavascript.net/04_data.html)
+
+---
+
