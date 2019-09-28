@@ -3,6 +3,7 @@
 - [Aula 03 - Linguagem JavaScript: _Arrays_ e Funções](#aula-03---linguagem-javascript-arrays-e-fun%c3%a7%c3%b5es)
 - [Aula 04 - Linguagem JavaScript: Invocação e `this` em funções](#aula-04---linguagem-javascript-invoca%c3%a7%c3%a3o-e-this-em-fun%c3%a7%c3%b5es)
 - [Aula 05 - Linguagem JavaScript: Protótipos de funções](#aula-05---linguagem-javascript-prot%c3%b3tipos-de-fun%c3%a7%c3%b5es)
+- [Aula 06 - Node.js: Introdução](#aula-06---nodejs-introdu%c3%a7%c3%a3o)
 
 ---
 
@@ -185,5 +186,53 @@ prototype chain
 - [Eloquent Java Script]
   - [Capítulo 4](https://eloquentjavascript.net/04_data.html)
   - [Capítulo 6](https://eloquentjavascript.net/06_object.html)
+
+---
+
+# Aula 06 - Node.js: Introdução
+
+_27-09-2019 (12:30/14h00 - G.0.08)_
+
+- Node.js:  Google's **V8 JavaScript engine** + **event loop** + **low-level I/O API**;
+- **Event Loop** para executar **operações** (na forma de **callbacks**) quando um **evento** ocorre.
+- _Felix Geisendörfer_: “everything runs in parallel except your code.”
+- Vários **callbacks** podem responder a um mesmo evento, **mas só um** é executado em cada instante – **sequencialmente**.
+- Os **callbacks NÃO são interrompidos por outros callbacks**, nem correm em paralelo com outros callbacks.
+- Do ponto de vista da linguagem JavaScript o Node.js oferece um ambiente _single-threaded_.
+- Todas as operações de I/O do Node.js podem ser executadas em paralelo e.g. ler ficheiros; pedidos HTTP,….
+- As operações de I/O usam técnicas **non-blocking**.
+
+---
+
+Distinção entre os modelos:
+
+- single-threaded com IO bloqueante
+- _multi-threaded_
+- single-threaded com IO não-bloqueante assíncrono
+
+Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
+
+- Esquematização num diagrama de sequência que evidencia a diferença entre o modelo de chamada síncrono vs assíncrono.
+- Exemplo de bloqueio da thread principal Node.js
+  
+---
+
+- Módulos em Node.js
+  - `require(‘nome’)` -- incorpora um módulo Node na forma de um objecto.
+  - **módulo** -- biblioteca Javascript que disponibiliza funcionalidades.
+  - `fs = require('fs')` -- módulo _file system_
+
+---
+
+**Recursos**
+
+- [Código da aula](https://github.com/isel-leic-pi/PI-1920i-LI52D/commit/6d77dddc150fcd79da6749ce352d3fef41a84884)
+- [Node.js 8 the right way (2nd Edition)](https://pragprog.com/book/jwnode2/node-js-8-the-right-way)
+  - Capítulo 1 - How Node.js Applications Work
+  - Capítulo 2
+    - Programming for the Node.js Event Loop
+    - Reading and Writing Files Asynchronously
+- [Node.js documentation](https://nodejs.org/en/docs/)
+- [Módulo `fs`](https://nodejs.org/dist/latest-v11.x/docs/api/fs.html)
 
 ---
