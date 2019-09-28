@@ -2,6 +2,7 @@
 - [Aula 02 - Linguagem JavaScript: Variáveis e *scope*, tipos primitivos e objetos](#aula-02---linguagem-javascript-vari%c3%a1veis-e-scope-tipos-primitivos-e-objetos)
 - [Aula 03 - Linguagem JavaScript: _Arrays_ e Funções](#aula-03---linguagem-javascript-arrays-e-fun%c3%a7%c3%b5es)
 - [Aula 04 - Linguagem JavaScript: Invocação e `this` em funções](#aula-04---linguagem-javascript-invoca%c3%a7%c3%a3o-e-this-em-fun%c3%a7%c3%b5es)
+- [Aula 05 - Linguagem JavaScript: Protótipos de funções](#aula-05---linguagem-javascript-prot%c3%b3tipos-de-fun%c3%a7%c3%b5es)
 
 ---
 
@@ -148,3 +149,41 @@ _20-09-2019 (12:30/14h00 - G.0.08)_
 - [strict mode](http://devdocs.io/javascript/strict_mode)
 - [TPC 02](TPC#tpc-02)
 
+---
+
+# Aula 05 - Linguagem JavaScript: Protótipos de funções
+
+_25-09-2019 (09:30/12h30 - G.0.13)_
+
+- _Prototypes_
+  - Objeto ––– `constructor` –––> função Construtora (código) ––– `prototype` –––> objeto Protótipo.
+  - O protótipo tem a semântica do padrão de desenho Prototype
+  - O protótipo serve de “modelo” à criação de novos objetos
+  - Cada objeto tem uma propriedade implícita que refere o seu protótipo.
+  - Exemplos de atualização do `prototype` e reflexo nos objetos com esse `prototype`
+  - __proto__ -- !!!!Não standard!!!!!!
+  - `Object.create(prototipo)` -- cria um novo objeto cujo protótipo é o parâmetro recebido
+
+- _Properties Lookup_ (**o objeto tem precedência sobre o protótipo**)
+  - Primeiro procura no objeto uma propriedade com o nome igual
+  - Caso não encontre, então procura no prototype uma propriedade com esse nome
+prototype chain
+- Sobreposição de propriedades e comportamento do _prototype chain_
+- Acesso ao protótipo de um objeto: `obj.constructor.prototype` ou `Object.getPrototypeOf(obj)`
+
+- A maioria das funções par manipulação de _arrays_ estão no seu prototype. Exemplos de utilização: `filter`, `foreach`, `push`, `pop`, `map`
+
+- É possível acrescentar ou alterar comportamento a um "tipo" através do seu *prototype*.
+
+- Nas _arrow functions_ comportamento relativo ao `this` altera-se: **o `this` de uma _arrow function_ é sempre o `this` que existia no momento da definição**. Sendo assim o `this` não muda dependendo da forma como a função é chamada
+
+---
+
+**Recursos**
+
+- [Código da aula](https://github.com/isel-leic-pi/PI-1920i-LI52D/commit/f30191e0601d7e21fed73eb2dcaf5e0094f55836)
+- [Eloquent Java Script]
+  - [Capítulo 4](https://eloquentjavascript.net/04_data.html)
+  - [Capítulo 6](https://eloquentjavascript.net/06_object.html)
+
+---
