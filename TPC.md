@@ -1,6 +1,7 @@
 
 - [TPC 01](#tpc-01)
 - [TPC 02](#tpc-02)
+- [TPC 03](#tpc-03)
 
 ---
 
@@ -16,3 +17,9 @@
 
 - Resolver os exercícios propostos em [Scope Chains And Closures Workshop](https://github.com/workshopper/scope-chains-closures)
 - Resolver os exercícios propostos em [Functional Javascript Workshop](https://github.com/timoxley/functional-javascript-workshop)
+
+# TPC 03
+
+- Usando o módulo [`net`](https://nodejs.org/api/net.html) do Node.js: 
+  1. Implementar um servidor TCP que usa o módulo `monitoring-fs` desenvolvido na [aula 07](Sumários#aula-07---nodejs-m%c3%b3dulo-fse-objeto-process-cria%c3%a7%c3%a3o-de-m%c3%b3dulos) que notifica os seus clientes dos eventos de *filesystem* gerados.
+  2. Implementar um cliente TCP que se liga à aplicação servidora e mostra na consola as mensagens de eventos que esta envia.

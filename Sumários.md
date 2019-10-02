@@ -4,6 +4,7 @@
 - [Aula 04 - Linguagem JavaScript: Invocação e `this` em funções](#aula-04---linguagem-javascript-invoca%c3%a7%c3%a3o-e-this-em-fun%c3%a7%c3%b5es)
 - [Aula 05 - Linguagem JavaScript: Protótipos de funções](#aula-05---linguagem-javascript-prot%c3%b3tipos-de-fun%c3%a7%c3%b5es)
 - [Aula 06 - Node.js: Introdução](#aula-06---nodejs-introdu%c3%a7%c3%a3o)
+- [Aula 07 - Node.js: Módulo `fs`e objeto `process`. Criação de módulos](#aula-07---nodejs-m%c3%b3dulo-fse-objeto-process-cria%c3%a7%c3%a3o-de-m%c3%b3dulos)
 
 ---
 
@@ -60,6 +61,8 @@ _13-09-2019 (12:30/14h00 - G.0.08)_
 - Sistema de tipos EcmaScript edição 6: `Object` e **Primitivos** (todos os outros que não são `Object`)
 - Tipos Primitivos: `Undefined`, `Null`, `Boolean`, `Number`, `String`.
 - operador `typeof` e `instanceof`
+- **template strings** -- suporte para _expression interpolation_ `=>` `${expression}`
+
 - Objetos
   - Um **objeto** em JavaScript é um contentor de pares nome-valor!
   - **Objeto Literal**: `{ prop1: valor1, prop: valor2, …}`
@@ -180,6 +183,10 @@ prototype chain
 
 ---
 
+Aula prática. Resolução do [Functional Javascript Workshop](https://github.com/timoxley/functional-javascript-workshop).
+
+---
+
 **Recursos**
 
 - [Código da aula](https://github.com/isel-leic-pi/PI-1920i-LI52D/commit/f30191e0601d7e21fed73eb2dcaf5e0094f55836)
@@ -236,3 +243,48 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 - [Módulo `fs`](https://nodejs.org/dist/latest-v11.x/docs/api/fs.html)
 
 ---
+
+# Aula 07 - Node.js: Módulo `fs`e objeto `process`. Criação de módulos
+
+_02-10-2019 (09:30/12h30 - G.0.13)_
+
+- Módulo `fs` - Monitorização de atividade no *filesystem*
+- `process.argv` - _arguments vector_ -- argumentos da linha de comando.
+- **Idiomatic Node.js callback convention** -- `(err, data) => void`:
+  - Sucesso: `err` é `null` ou `undefined`
+  - Falha: `err` tem um objeto `Error`
+- Definição de um módulo en Node.js
+  - É exportado o que estiver em `module.exports`
+  - Esta propriedade é iniciada com um objeto vazio.
+  - Podem ser acrescentadas propriedades a esse objeto: Exº `module.exports.prop1 = ...`
+  - O objeto pode ser substituído por um novo: Exº `module.exports = ...`
+  - É comum módulos retornarem um objeto função: Exº `module.exports = function() { }`
+
+- Módulo `events`
+  - Classe de objetos `EventEmitter`
+  - Módulo retorna uma função construtora.
+
+---
+
+- Exemplo prático:
+  - Implementação de uma aplicação monitoriza alterações a uma *path* (ficheiro ou diretoria)
+  - Criação do um módulo com a funcionalidade de monitorização de uma *path* (`monitoring-fs.js`) e o módulo principal usa esse módulo
+    - Implementação da notificação através de *callback*
+    - Implementação da notificação através de um `EventEmitter`
+
+---
+
+**Recursos**
+
+- [Código da aula]
+  - [Commit1](https://github.com/isel-leic-pi/PI-1920i-LI52D/commit/7a18fcdc57469e312a9115d3b3d716d05ac2d5c0)
+  - [Commit2](https://github.com/isel-leic-pi/PI-1920i-LI52D/commit/d998af1a0298ca5ada5f733e57e0c4d887c08748)
+  - [Commit3](https://github.com/isel-leic-pi/PI-1920i-LI52D/commit/11c972067aaf49ff3eee5a70340c11a786f44db7)
+  - [Commit4](https://github.com/isel-leic-pi/PI-1920i-LI52D/commit/90c3061fbac07a5d0d0e39e1d1b92c806505a4a8)
+  - [Commit5](https://github.com/isel-leic-pi/PI-1920i-LI52D/commit/c5f7b5c09c3110229c8c65608f7da0a59a7e1a53)
+  - [Commit6](https://github.com/isel-leic-pi/PI-1920i-LI52D/commit/50c50f5aa952e2182ce5e6a09c0cc2a2192da560)
+- [Módulo `fs`](https://nodejs.org/dist/latest-v11.x/docs/api/fs.html)
+- [Objeto `Process`](https://nodejs.org/dist/latest-v11.x/docs/api/process.html#process_process)
+- [Módulos em node.js](https://nodejs.org/dist/latest-v11.x/docs/api/modules.html)
+- [Módulo Events](https://nodejs.org/api/events.html)
+- [TPC 03](TPC#tpc-03)
