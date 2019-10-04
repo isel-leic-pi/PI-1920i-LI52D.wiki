@@ -5,6 +5,7 @@
 - [Aula 05 - Linguagem JavaScript: Protótipos de funções](#aula-05---linguagem-javascript-prot%c3%b3tipos-de-fun%c3%a7%c3%b5es)
 - [Aula 06 - Node.js: Introdução](#aula-06---nodejs-introdu%c3%a7%c3%a3o)
 - [Aula 07 - Node.js: Módulo `fs`e objeto `process`. Criação de módulos](#aula-07---nodejs-m%c3%b3dulo-fse-objeto-process-cria%c3%a7%c3%a3o-de-m%c3%b3dulos)
+- [Aula 08 - Node.js: Networking](#aula-08---nodejs-networking)
 
 ---
 
@@ -288,3 +289,36 @@ _02-10-2019 (09:30/12h30 - G.0.13)_
 - [Módulos em node.js](https://nodejs.org/dist/latest-v11.x/docs/api/modules.html)
 - [Módulo Events](https://nodejs.org/api/events.html)
 - [TPC 03](TPC#tpc-03)
+
+---
+
+# Aula 08 - Node.js: Networking
+
+_04-10-2019 (12:30/14h00 - G.0.08)_
+
+- Serviços de Rede: 1) **ligam** _endpoints_ e 2) **transmitem** dados entre os endpoints.
+- Serviços Socket TCP, servidor - cliente:
+  - servidor - _bind_ num porto com número.
+  - clientes - _connect_ ao porto do servidor.  
+- _Networking_, modulo `require(‘net’)`
+  - `server = require(‘net’).createServer(socket => void )`
+  - `server.listen(port)` -- vincula o port especificado
+  - `net.Socket` e `net.Server` são do tipo `EventEmitter` e permitem escutar nos eventos. e.g. `socket.on('close', () => void)`
+- Ex: Implementação do [TPC 03](TPC#tpc-03): servidor envia ao cliente notificações alterações sobre um ficheiro ou diretoria, utilizando o módulo desenvolvido na aula anterior.
+  - Implementação do servidor e cliente de teste a partir de uma consola com **telnet**
+    - Registo nos eventos
+      - do socket servidor (`net.Server`): `listen`, `connection` e `error`
+      - do socket (`net.Socket`): `error`, `close`
+  - Implementação de um cliente que se liga à aplicação servidora e mostra na consola os *strings* recebidas
+    - Criação do socket: `new net.Socket()`
+    - Ligação: `socket.connect()`
+      - Registo nos eventos: `connect` e `data
+
+**Recursos**
+
+- [Código da aula](https://github.com/isel-leic-pi/PI-1920i-LI52D/commit/07c184df6249e0d3dad374eb6fb6859f8f0fae61)
+- [Módulo `net`](https://nodejs.org/dist/latest-v11.x/docs/api/net.html)
+- [Node.js 8 the right way (2nd Edition)](https://pragprog.com/book/jwnode2/node-js-8-the-right-way)
+  - Capítulo 3 - Listening for Socket Connections
+
+---
