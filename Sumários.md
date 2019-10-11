@@ -6,6 +6,7 @@
 - [Aula 06 - Node.js: Introdução](#aula-06---nodejs-introdu%c3%a7%c3%a3o)
 - [Aula 07 - Node.js: Módulo `fs`e objeto `process`. Criação de módulos](#aula-07---nodejs-m%c3%b3dulo-fse-objeto-process-cria%c3%a7%c3%a3o-de-m%c3%b3dulos)
 - [Aula 08 - Node.js: Networking](#aula-08---nodejs-networking)
+- [Aula 09 - NPM. Módulo Mocha. World Wide Web](#aula-09---npm-m%c3%b3dulo-mocha-world-wide-web)
 
 ---
 
@@ -322,3 +323,46 @@ _04-10-2019 (12:30/14h00 - G.0.08)_
   - Capítulo 3 - Listening for Socket Connections
 
 ---
+
+# Aula 09 - NPM. Módulo Mocha. World Wide Web
+
+_09-10-2019 (09:30/12h30 - G.0.13)_
+
+- Node Package Manager (`npm`)
+  - É constituído por 3 componentes:
+    - [website](https://npmjs.com/)
+    - [Command Line Interface (CLI)](https://docs.npmjs.com/cli/npm)
+    - [Registry](https://docs.npmjs.com/misc/registry)
+  - npm CLI
+    - `npm init` - Cria um ficheiro package.json
+    - `npm install leftpad` - instala a última versão do modulo `leftpad`
+    - `npm install mocha --save-dev --save-exact` - instala o módulo `mocha` como dependência de desenvolvimento e grava a versão exata.
+
+---
+
+- Testes unitários com a framework Mocha
+  - Asserts using Node.js builtin `assert` module.
+  - Asserts using the Chai expect/should style
+  
+---
+
+- _World Wide Web_
+  - Perspetiva Histórica
+  - Princípios da _World Wide Web_
+    - Identificação - URI
+    - Interação - HTTP
+    - Formatos - HTML, Json, Texto, etc.
+  
+---
+
+**Recursos**
+
+- [Código da aula](https://github.com/isel-leic-pi/PI-1920i-LI52D/commit/8e2bdcf7410c6ec2d2bc7515ed42d849c8c48e78)
+- [TPC 04](TPC#tpc-04)
+- [Mocha](https://mochajs.org/)
+- [Chai Expect/Should assertions](https://www.chaijs.com/api/bdd/)
+- [Information Management: A Proposal](https://www.w3.org/History/1989/proposal.html)
+- [Architecture of the World Wide Web, Volume One](https://www.w3.org/TR/webarch/)
+
+---
+
