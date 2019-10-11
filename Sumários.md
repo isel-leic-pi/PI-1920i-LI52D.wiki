@@ -7,6 +7,7 @@
 - [Aula 07 - Node.js: Módulo `fs`e objeto `process`. Criação de módulos](#aula-07---nodejs-m%c3%b3dulo-fse-objeto-process-cria%c3%a7%c3%a3o-de-m%c3%b3dulos)
 - [Aula 08 - Node.js: Networking](#aula-08---nodejs-networking)
 - [Aula 09 - NPM. Módulo Mocha. World Wide Web](#aula-09---npm-m%c3%b3dulo-mocha-world-wide-web)
+- [Aula 10 - URIs. Protocolo HTTP (Introdução)](#aula-10---uris-protocolo-http-introdu%c3%a7%c3%a3o)
 
 ---
 
@@ -366,3 +367,84 @@ _09-10-2019 (09:30/12h30 - G.0.13)_
 
 ---
 
+# Aula 10 - URIs. Protocolo HTTP (Introdução)
+
+_11-10-2019 (12:30/14h00 - G.0.08)_
+
+- URI (Uniform Resource Identifier) - Identificador único de um recurso
+  - URN (Uniform Resource Name) - Identifica o recurso por nome
+  - URL ( Uniform Resource Locator) - Identifica o recurso indicando a forma de acesso e a sua localização
+
+- URL
+  - Sintaxe:
+
+  ``` url
+
+  URL = scheme:[//[userinfo@]host[:port]]path[?query][#fragment]
+
+  ```
+
+---
+
+- HTTP (_Hypertext Transfer Protocol_)
+  - Características do HTTP:
+    - nível aplicacional
+    - **_stateless_**
+    - pedido-resposta
+    - o protocolo subjacente deve suportar entrega fiável – e.g. TCP.
+  - Sintaxe de um pedido HTTP:
+    `<Request Line>\r\n`
+    `[<HeaderFields>\r\n]+`
+    `\r\n`
+    - `Request Line: <RequestMethod> <Uri> <HttpVersion>`
+      - RequestMethod: 'GET´| ´POST` | `PUT` | `DELETE`, ...
+      - Uri: Uri absoluto para o recurso ou apenas a componente da _path_ e seguintes
+      - HTTP/1.1
+    - HeaderFields: Pares `<Name>: <Value>`
+      - Headers pedido: _Host_, _Accept_, Cookie, etc
+      - Headers resposta: _Server_, _Set-Cookie_, _Cache-Control_
+      - Headers entidade (podem ser usados nos pedidos e respostas): _Content-Type_, _Content-Length_, _Content_Encoding_
+
+- Sintaxe de uma resposta HTTP:
+  - `Response Line: <HttpVersion> <StatusCode> <StatusMessage>`
+  - `[<HeaderFields>\r\n]+`
+
+- Pedidos e resposta HTTP via _telnet_:
+  
+``` http
+    > set crlf
+    > open www.example.com 80
+    > PRES ENTER
+    > GET / HTTP/1.1
+    > Host: www.example.com
+    > duas vezes CRLF
+
+    HTTP/1.1 303 See Other
+    Content-Type: text/html; charset=UTF-8
+    Location: https://www.isel.pt/
+    Server: Microsoft-IIS/8.5
+    Date: Fri, 29 Mar 2019 19:01:20 GMT
+    Connection: close
+    Content-Length: 143
+
+    <head><title>Document Moved</title></head>
+    <body><h1>Object Moved</h1>This document may be found <a HREF="https://www.isel.pt/">here</    a></body>
+```
+
+- Demonstração de pedidos e resposta HTTP via _curl_, _browser_ e Postman;
+- Parâmetros em _query-string_
+- **URIs**, **recursos** e sua **representação**.
+
+- Exemplo do mesmo *recurso* com duas representações XML ou json:
+  - [api.worldweatheronline.com/past-weather.ashx?format=xml](http://api.worldweatheronline.com/premium/v1/past-weather.ashx?q=37.017,-7.933&date=2018-04-01&enddate=2018-04-30&tp=24&format=xml&key=2b47b86dfc2a4212b9f95738181610)
+  - [api.worldweatheronline.com/past-weather.ashx?format=json](http://api.worldweatheronline.com/premium/v1/past-weather.ashx?q=37.017,-7.933&date=2018-04-01&enddate=2018-04-30&tp=24&format=json&key=2b47b86dfc2a4212b9f95738181610)
+
+---
+
+**Recursos**
+
+- [Information Management: A Proposal](https://www.w3.org/History/1989/proposal.html)
+- [Architecture of the World Wide Web, Volume One](https://www.w3.org/TR/webarch/)
+- [URI](https://en.wikipedia.org/wiki/Uniform_Resource_Identifier)
+- [URL](https://en.wikipedia.org/wiki/URL)
+- [URI Schemes @ IANA](https://www.iana.org/assignments/uri-schemes/uri-schemes.xhtml)
