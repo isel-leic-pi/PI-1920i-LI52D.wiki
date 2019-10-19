@@ -5,6 +5,7 @@
 * [Notícias](Notícias)
 * [Sumários](Sumários)
 * [Avaliação](Avaliação)
+* [Trabalho Prático](TrabalhoPrático)
 * [Bibliografia](Bibliografia)
 * Moodle (o acesso a estas páginas requer autenticação com a conta do ISEL)
   * [Página da Unidade curricular de PI e da turma LI52D](https://1819.moodle.isel.pt/course/view.php?id=4372)

@@ -2,6 +2,7 @@
 Todas as notícias da turma LI52D de PI são publicadas nesta página.
 
 - [N1 - Formação dos grupos e criação dos repositórios no Github](#n1---forma%c3%a7%c3%a3o-dos-grupos-e-cria%c3%a7%c3%a3o-dos-reposit%c3%b3rios-no-github)
+- [N2 - Trabalho Prático - Parte 1](#n2---trabalho-pr%c3%a1tico---parte-1)
 
 ---
 
@@ -19,3 +20,12 @@ No repositório do aluno definido no ponto 3, criar um repositório privado com 
 Nesse repositório, atribuir permissões de leitura ao user `lfalcao-isel` e de escrita aos restantes elementos do grupo.
 
 ---
+
+# N2 - Trabalho Prático - Parte 1
+
+<small>_19/10/2019_</small>
+
+Já está disponível o das [parte 1](PI-1920-1-Trab-P1) do trabalho prático.
+
+---
+
