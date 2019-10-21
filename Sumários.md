@@ -8,6 +8,7 @@
 - [Aula 08 - Node.js: Networking](#aula-08---nodejs-networking)
 - [Aula 09 - NPM. Módulo Mocha. World Wide Web](#aula-09---npm-m%c3%b3dulo-mocha-world-wide-web)
 - [Aula 10 - URIs. Protocolo HTTP (Introdução)](#aula-10---uris-protocolo-http-introdu%c3%a7%c3%a3o)
+- [Aula 11 - Protocolo HTTP. Desenho de uma Web API com os princípios REST](#aula-11---protocolo-http-desenho-de-uma-web-api-com-os-princ%c3%adpios-rest)
 
 ---
 
@@ -404,10 +405,12 @@ _11-10-2019 (12:30/14h00 - G.0.08)_
       - Headers pedido: _Host_, _Accept_, Cookie, etc
       - Headers resposta: _Server_, _Set-Cookie_, _Cache-Control_
       - Headers entidade (podem ser usados nos pedidos e respostas): _Content-Type_, _Content-Length_, _Content_Encoding_
+    - Corpo da pedido (aka. *body* or *payload*), caso exista
 
 - Sintaxe de uma resposta HTTP:
   - `Response Line: <HttpVersion> <StatusCode> <StatusMessage>`
   - `[<HeaderFields>\r\n]+`
+  - Corpo da resposta (aka. *body* or *payload*), caso exista
 
 - Pedidos e resposta HTTP via _telnet_:
   
@@ -432,12 +435,6 @@ _11-10-2019 (12:30/14h00 - G.0.08)_
 ```
 
 - Demonstração de pedidos e resposta HTTP via _curl_, _browser_ e Postman;
-- Parâmetros em _query-string_
-- **URIs**, **recursos** e sua **representação**.
-
-- Exemplo do mesmo *recurso* com duas representações XML ou json:
-  - [api.worldweatheronline.com/past-weather.ashx?format=xml](http://api.worldweatheronline.com/premium/v1/past-weather.ashx?q=37.017,-7.933&date=2018-04-01&enddate=2018-04-30&tp=24&format=xml&key=2b47b86dfc2a4212b9f95738181610)
-  - [api.worldweatheronline.com/past-weather.ashx?format=json](http://api.worldweatheronline.com/premium/v1/past-weather.ashx?q=37.017,-7.933&date=2018-04-01&enddate=2018-04-30&tp=24&format=json&key=2b47b86dfc2a4212b9f95738181610)
 
 ---
 
@@ -448,3 +445,58 @@ _11-10-2019 (12:30/14h00 - G.0.08)_
 - [URI](https://en.wikipedia.org/wiki/Uniform_Resource_Identifier)
 - [URL](https://en.wikipedia.org/wiki/URL)
 - [URI Schemes @ IANA](https://www.iana.org/assignments/uri-schemes/uri-schemes.xhtml)
+
+---
+
+# Aula 11 - Protocolo HTTP. Desenho de uma Web API com os princípios REST
+
+_16-10-2019 (09:30/12h30 - G.0.13)_
+
+- Gamas de códigos de estado HTTP:
+  - 1xx - Resposta informativa
+    - Mais relevantes: 100
+  - 2xx - Sucesso
+    - Mais relevantes: 200 e 201
+  - 3xx - Redirecionamento
+    - Mais relevantes: 301 e 302
+  - 4xx - Erro de cliente
+    - Mais relevantes: 400, 403 e 404
+  - 500 - Erro no servidor
+    - 500, 502 e 504
+
+- Semântica do métodos HTTP (RESTFull API - baseada em HTTP + recursos identificados por URI)
+  - GET - Obtenção de uma representação do recurso identificado pelo Uri do pedido
+  - PUT - Criação ou atualização (total) de um recurso identificado pelo Uri do pedido
+    - Permite criar o recurso quando o seu URI é conhecido antes de este existir
+  - DELETE - Remoção de um recurso identificado pelo Uri do pedido
+  - POST - Adição de um recurso como subordinado do recurso identificado pelo Uri do pedido
+    - Forma de criar um recurso quando o URI deste não é conhecido antes de este existir
+
+- Classificação dos métodos HTTP e conteúdo do *body*:
+
+|Método   | Seguro   | Idempotente  | Body     |
+|---------|----------|--------------|----------|
+| GET     |    v     |   v          |          |
+| PUT     |          |   v          |    v     |
+| DELETE  |          |   v          |          |
+| POST    |          |              |    v     |
+
+- Desenho de uma API HTTP que segue os princípios REST (Representational State Transfer)
+  
+---
+
+Desenho e documentação da API para a aplicação Better Book Bundle Builder (B4)
+
+---
+
+**Recursos**
+
+- [Código da aula](https://github.com/isel-leic-pi/PI-1920i-LI52D/commit/e516c9c0c95c2cc127e5e9156fae1629cd7fb0d1)
+- [Métodos HTTP](https://www.w3.org/Protocols/rfc2616/rfc2616-sec9.html#sec9)
+- [HTTP Status codes](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes)
+- [REST API Tutorial](https://restfulapi.net/)
+- [Node.js 8 the right way (2nd Edition)](https://pragprog.com/book/jwnode2/node-js-8-the-right-way)
+  - Capítulo 7 - Developing RESTful Web Services
+
+---
+
