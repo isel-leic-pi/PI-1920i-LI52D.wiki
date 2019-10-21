@@ -9,6 +9,7 @@
 - [Aula 09 - NPM. Módulo Mocha. World Wide Web](#aula-09---npm-m%c3%b3dulo-mocha-world-wide-web)
 - [Aula 10 - URIs. Protocolo HTTP (Introdução)](#aula-10---uris-protocolo-http-introdu%c3%a7%c3%a3o)
 - [Aula 11 - Protocolo HTTP. Desenho de uma Web API com os princípios REST](#aula-11---protocolo-http-desenho-de-uma-web-api-com-os-princ%c3%adpios-rest)
+- [Aula 12 - Participação dos alunos no Pitch Bootcamp X](#aula-12---participa%c3%a7%c3%a3o-dos-alunos-no-pitch-bootcamp-x)
 
 ---
 
@@ -500,3 +501,10 @@ Desenho e documentação da API para a aplicação Better Book Bundle Builder (B
 
 ---
 
+# Aula 12 - Participação dos alunos no Pitch Bootcamp X
+
+_18-10-2019 (12:30/14h00 - G.0.08)_
+
+Não houve aula de modo a permitir aos alunos a presença no [Pitch Bootcamp X](https://www.facebook.com/events/913116129046414/), a decorrer no ISEL.
+
+---
