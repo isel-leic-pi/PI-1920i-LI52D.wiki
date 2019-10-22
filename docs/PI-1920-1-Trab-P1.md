@@ -12,8 +12,8 @@ Semestre de Inverno de 2019/2020 – **1ª Parte do Trabalho prático**
 
 # Introdução
 
-A avaliação da componente prática da disciplina de Programação na Internet será realizada com base na aplicação CIBORG (Chelas Internat BOaRd Games), a ser desenvolvida ao longo do semestre. A aplicação fornece acesso, através de uma interface web (hipermédia), a algumas das funcionalidades disponibilizadas pelo sítio [Board Game Atlas](https://www.boardgameatlas.com/), fazendo para esse efeito uso da sua Web API:
-[https://www.boardgameatlas.com/api/docs](https://www.boardgameatlas.com/api/docs). Para viabilizar o acesso a esta API, cada grupo tem de solicitar a criação de token (client_id) para identificação da aplicação que vai desenvolver. Esse token será incluído em todos os pedidos HTTP realizados. A descrição dos passos necessários à criação deste token está aqui: https://www.boardgameatlas.com/api/docs/apps​. Note que a API é de uso livre e como tal espera-se que obedeça às [regras de boa utilização](https://www.boardgameatlas.com/api/docs/ratelimits).
+A avaliação da componente prática da disciplina de Programação na Internet será realizada com base na aplicação CIBORG (Chelas Internet BOaRd Games), a ser desenvolvida ao longo do semestre. A aplicação fornece acesso, através de uma interface web (hipermédia), a algumas das funcionalidades disponibilizadas pelo sítio [Board Game Atlas](https://www.boardgameatlas.com/), fazendo para esse efeito uso da sua Web API:
+[https://www.boardgameatlas.com/api/docs](https://www.boardgameatlas.com/api/docs). Para viabilizar o acesso a esta API, cada grupo tem de solicitar a criação de token (client_id) para identificação da aplicação que vai desenvolver. Esse token será incluído em todos os pedidos HTTP realizados. A descrição dos passos necessários à criação deste token está [aqui](https://www.boardgameatlas.com/api/docs/apps). Note que a API é de uso livre e como tal espera-se que obedeça às [regras de boa utilização](https://www.boardgameatlas.com/api/docs/ratelimits).
 
 O desenvolvimento será realizado de forma incremental, envolvendo necessariamente vários ciclos de refactoring do código produzido e, por isso, é fundamental que faça uso de técnicas Object-Oriented e de boas práticas de programação em geral, de modo a reduzir o esforço associado a cada ciclo.
 
@@ -50,7 +50,9 @@ Desenvolver uma aplicação Web que disponibiliza uma Web API que segue os princ
 
 A aplicação devem ser desenvolvida com a tecnologia Node.js. Para o atendimento de pedidos HTTP deve ser usado o módulo [http](https://nodejs.org/api/http.html). Pare realização de pedidos, pode ser usado o módulo http ou em alternativa o módulo [request](https://www.npmjs.com/package/request).
 
-Os dados que são próprios da aplicação devem ser guardados no índice CIBORG da base de dados ElasticSearch.
+A API Board Games Atlas é usada para obtenção de dados (consulta) sobre os jogos.
+
+Os dados que são próprios da aplicação, que podem ser criados alteados e apagados, nomeadamente toda a gestão de grupos, devem ser guardados no índice `ciborg` da base de dados ElasticSearch.
 
 Qualquer um dos módulos base do Node.js pode ser usado. Além destes, nesta 1ª parte do trabalho, apenas podem ser usados os seguintes módulos:
 
@@ -60,7 +62,7 @@ Qualquer um dos módulos base do Node.js pode ser usado. Além destes, nesta 1ª
   
 Qualquer outro módulo que pretenda usar, deve ser previamente debatido e autorizado pelo respetivo docente.
 
-Todos os pedidos PUT e POST devem de enviar os seus dados no corpo do pedido (_body_) e não na _query string_. [Aqui](https://nodejs.org/en/docs/guides/anatomy-of-an-http-transaction/#request-body) pode ver como lidar com os dados do corpo do pedido HTTP usando o módulo `http`.
+Todos os pedidos PUT e POST devem enviar os seus dados no corpo do pedido (_body_) e não na _query string_. [Aqui](https://nodejs.org/en/docs/guides/anatomy-of-an-http-transaction/#request-body) pode ver como lidar com os dados do corpo do pedido HTTP usando o módulo `http`.
 
 A aplicação servidora deve ser constituída por <u>pelo menos</u> 5 módulos Node:
 
