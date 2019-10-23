@@ -10,6 +10,7 @@
 - [Aula 10 - URIs. Protocolo HTTP (Introdução)](#aula-10---uris-protocolo-http-introdu%c3%a7%c3%a3o)
 - [Aula 11 - Protocolo HTTP. Desenho de uma Web API com os princípios REST](#aula-11---protocolo-http-desenho-de-uma-web-api-com-os-princ%c3%adpios-rest)
 - [Aula 12 - Participação dos alunos no Pitch Bootcamp X](#aula-12---participa%c3%a7%c3%a3o-dos-alunos-no-pitch-bootcamp-x)
+- [Aula 13 - Módulos `request` e `http`. Aula prática](#aula-13---m%c3%b3dulos-request-e-http-aula-pr%c3%a1tica)
 
 ---
 
@@ -506,5 +507,43 @@ Desenho e documentação da API para a aplicação Better Book Bundle Builder (B
 _18-10-2019 (12:30/14h00 - G.0.08)_
 
 Não houve aula de modo a permitir aos alunos a presença no [Pitch Bootcamp X](https://www.facebook.com/events/913116129046414/), a decorrer no ISEL.
+
+---
+
+# Aula 13 - Módulos `request` e `http`. Aula prática
+
+_23-10-2019 (12:30/14h00 - G.0.08)_
+
+- Utilização do módulo `Request` para realização de pedidos HTTP
+  - Simplificação da utilização do módulo `http`
+  - Utilização dos endpoints do serviço Postman Echo para teste da utilização do módulo
+
+---
+
+- Utilização do módulo 'http' para implementação de um servidor HTTP
+  - Criação do servidor: `http.createServer()`
+  - Callback invocado em cada pedido: `http.on('request', handleRequest)`
+  - Acesso ao pedido: `req.url`, `req.method`, `req.headers`
+  - Geração da resposta: `rsp.setHeader("Content-type", "text/plain")`, `rsp.write('SLB')`
+  - Obtenção dos dados do body:
+  
+  ```javascript
+  let data = ""
+  req.on('data', chunk => data += chunk.toString())
+  req.on('end', processBodyAndReply)
+  ```
+
+---
+
+- Aula prática de apoio à realização da [1ª parte do trabalho prático](PI-1920-1-Trab-P1).
+
+**Recursos**
+
+- Código da aula
+  - [Commit 1](https://github.com/isel-leic-pi/PI-1920i-LI52D/commit/2316c65a6ffd9b3e515b82a84b124e63e900ef1b)
+  - [Commit 2](https://github.com/isel-leic-pi/PI-1920i-LI52D/commit/5ecae5a02c3cc0ebbf7b128e02bd5498f233525a)
+- [Modulo Request](https://www.npmjs.com/package/request)
+- [Postman Echo](https://docs.postman-echo.com)
+- [Modulo http](https://nodejs.org/api/http.html)
 
 ---
