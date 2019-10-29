@@ -3,6 +3,7 @@ Todas as notícias da turma LI52D de PI são publicadas nesta página.
 
 - [N1 - Formação dos grupos e criação dos repositórios no Github](#n1---forma%c3%a7%c3%a3o-dos-grupos-e-cria%c3%a7%c3%a3o-dos-reposit%c3%b3rios-no-github)
 - [N2 - Trabalho Prático - Parte 1](#n2---trabalho-pr%c3%a1tico---parte-1)
+- [N3 - Student Developer Pack - GitHub](#n3---student-developer-pack---github)
 
 ---
 
@@ -28,4 +29,10 @@ Nesse repositório, atribuir permissões de leitura ao user `lfalcao-isel` e de 
 Já está disponível o das [parte 1](PI-1920-1-Trab-P1) do trabalho prático.
 
 ---
+
+# N3 - Student Developer Pack - GitHub
+
+<small>_29/10/2019_</small>
+
+Toda a documentação do trabalho prático de PI deve ser criada no Wiki do repositório GitHub criado pelo grupo para o efeito. Para ter disponível a opção de criação um Wiki associado ao repositório, é necessário ter uma conta Pro. Todos os estudantes podem ter uma conta Pro, subscrevendo gratuitamente o [GitHub Student Developer Pack](https://help.github.com/en/github/teaching-and-learning-with-github-education/applying-for-a-student-developer-pack).
 
