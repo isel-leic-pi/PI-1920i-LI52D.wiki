@@ -11,6 +11,7 @@
 - [Aula 11 - Protocolo HTTP. Desenho de uma Web API com os princípios REST](#aula-11---protocolo-http-desenho-de-uma-web-api-com-os-princ%c3%adpios-rest)
 - [Aula 12 - Participação dos alunos no Pitch Bootcamp X](#aula-12---participa%c3%a7%c3%a3o-dos-alunos-no-pitch-bootcamp-x)
 - [Aula 13 - Módulos `request` e `http`. Aula prática](#aula-13---m%c3%b3dulos-request-e-http-aula-pr%c3%a1tica)
+- [Aula 14 - Sugestões para a realização do tabalho prático. ElasticSearch.](#aula-14---sugest%c3%b5es-para-a-realiza%c3%a7%c3%a3o-do-tabalho-pr%c3%a1tico-elasticsearch)
 
 ---
 
@@ -512,7 +513,7 @@ Não houve aula de modo a permitir aos alunos a presença no [Pitch Bootcamp X](
 
 # Aula 13 - Módulos `request` e `http`. Aula prática
 
-_23-10-2019 (12:30/14h00 - G.0.08)_
+_23-10-2019 (09:30/12h30 - G.0.13)_
 
 - Utilização do módulo `Request` para realização de pedidos HTTP
   - Simplificação da utilização do módulo `http`
@@ -545,5 +546,49 @@ _23-10-2019 (12:30/14h00 - G.0.08)_
 - [Modulo Request](https://www.npmjs.com/package/request)
 - [Postman Echo](https://docs.postman-echo.com)
 - [Modulo http](https://nodejs.org/api/http.html)
+
+---
+
+# Aula 14 - Sugestões para a realização do tabalho prático. ElasticSearch.
+
+_25-10-2019 (12:30/14h00 - G.0.08)_
+
+- Sugestão da criação do um módulo `router` que suporta as seguintes funcionalidades () 
+  - Registo dos endpoints e da função correspondente que executa a lógica associada (`router.get('/bundles/:id', booksApi.getBundle)`) 
+  - Este módulo recebe também todos os pedidos http e encaminha o pedido para a função correspondente a essa rota (`const http = require('http')`)
+  - No atendimento do medido enriquece os objetos `request` e `response` com membro adicionais que aixiliam o tratamento do pedido e o envio da resposta (`req.params.id`, `req.body` ou `rsp.json(obj)`).
+
+---
+
+- ElasticSearch - _schema-free_ + RESTful + NoSQL
+- ElasticSearch - Armazena e indexa documentos JSON via HTTP
+- _run_: `> elasticsearch`
+- RESTFull API
+- Elastic - Recursos = Documentos JSON
+- Documentos JSON URI = `elastic host``/``indice``/``type`
+   - `curl http://localhost:9200/_cat` -- informação do cluster
+   - `curl http://localhost:9200/_cat/indices` -- listar índices
+   - `curl http://localhost:9200/_all` -- detalhes de todos os índice
+   - `curl http://localhost:9200/bundles` -- detalhes de um índice, e.g. `bundles`
+   - `curl http://localhost:9200/bundles/_search` -- listar documentos de um índice, e.g. `bundles`
+   - `curl http://localhost:9200/bundle/_doc/b1001` -- detalhes de um documento com `_id` = `b1001`
+- Manipular: 
+  - `curl -X PUT http://localhost:9200/bundles` -- Criar um índice, e.g. `books`
+  - `curl -X DELETE http://localhost:9200/bundles/_doc/b001` -- Apagar o documento com `_id` = `b001`
+  - `curl -X POST` versus `PUT` para criar um documento.
+
+```curl
+> curl -X PUT --data "@bundle1.json" -H "Content-Type: application/json" http://localhost:9200/books/book/b01
+> curl -X POST --data "@bundle2.json" -H "Content-Type: application/json" http://localhost:9200/books/book
+```
+
+---
+
+**Recursos**
+
+- [Código da aula](https://github.com/isel-leic-pi/PI-1920i-LI52D/commit/8b3aa8e9610b4be88fcdc49d20901c8e51348887)
+- ElasticSearch
+  - [Getting started with Elasticsearch](https://www.elastic.co/guide/en/elasticsearch/reference/current/getting-started.html)
+  - [REST API](https://www.elastic.co/guide/en/elasticsearch/reference/current/rest-apis.html)
 
 ---
