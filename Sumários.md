@@ -15,6 +15,7 @@
 - [Aula 15 - Aula prática](#aula-15---aula-pr%c3%a1tica)
 - [Aula 16 - Aula prática](#aula-16---aula-pr%c3%a1tica)
 - [Aula 17 - Aula prática](#aula-17---aula-pr%c3%a1tica)
+- [Aula 18 - Módulo Express](#aula-18---m%c3%b3dulo-express)
 
 ---
 
@@ -621,3 +622,63 @@ _08-11-2019 (12:30/14h00 - G.0.08)_
 
 ---
 
+# Aula 18 - Módulo Express
+
+_13-11-2019 (09:30/12h30 - G.0.13)_
+
+- Módulo Express:
+  - Módulo que disponibiliza uma *framework web* robusta e extensível
+  - _Routing_
+    - Determina como a aplicação responde a um pedido para um _endpoint_
+    - Registo de rotas/_endpoints_
+      - Método HTTP
+      - _path_
+      - _handler_ - função que é invocada quando há um pedido para a rota registada
+  - Passagem de parâmetros/dados por:
+    - _route parameters_
+    - query-string
+    - corpo do pedido
+  - _Middlewares_
+    - São funções que têm acesso ao objeto `Request` (`req`) e `Response` (`res`) e a função `next`, no cíclo de atendimento de um pedido HTTP.
+    - função com o descritor `(req, resp, next) => void`
+    - Podem realizar as seguintes tarefas:
+      - Executar código
+      - Alterar os objetos `Request` e `Response`
+      - Terminar o pedido (enviando a resposta)
+      - Invocar o _middleware_ seguinte
+  
+  - Acesso ao corpo do pedido HTTP `req.body`
+    - É necessário um _middleware_ para cada `content-type`
+    - _Built-in middlewares_
+      - `express.static` - serve conteúdos estático
+      - `express.json` - _parsing_ de _payloads_ JSON
+      - `express.urlencoded` - _parsing_ de _URL-encoded payloads_
+    - Para outros *content types* são necessários *middlewares* externos
+
+---
+
+- Alteração da aplicação B4 substituindo a utilização do módulo 'router' e passando a usar o 'express'
+
+- Implementação de um middleware que mede e mostra na consola o tempo que demora o processamento de cada pedido HTTP, utilizando duas estratégias:
+  - Registo no evento `finish` do objeto `Response`
+  - Implementação do módulo `chelas-morgan` que disponibiliza esta funcionalidade
+
+- Utilização do módulo ´morgan´ para informação de log para cada pedido
+
+---
+
+**Recursos**
+
+- Código da aula
+  - [Commit 1](https://github.com/isel-leic-pi/PI-1920i-LI52D/commit/ea837763f23cf95106d5cfbb3c9620f0b35e7bf6)
+  - [Commit 2](https://github.com/isel-leic-pi/PI-1920i-LI52D/commit/e81fbc83a9ef59413df64b30e43fa2233fd86c6b)
+  - [Commit 3](https://github.com/isel-leic-pi/PI-1920i-LI52D/commit/54d598a83843e86fdec2edb257a83e0159d91020)
+  - [Commit 4](https://github.com/isel-leic-pi/PI-1920i-LI52D/commit/ae8a40909dcedddba3afc18772ee53ff42eb5ebc)
+- [Módulo Express](http://expressjs.com/)
+  - [_Middlewares_](http://expressjs.com/en/guide/writing-middleware.html)
+  - [*Routing*](http://expressjs.com/en/guide/routing.html)
+- [Módulo `morgan`](https://www.npmjs.com/package/morgan)
+- [Node.js 8 the right way (2nd Edition)](https://pragprog.com/book/jwnode2/node-js-8-the-right-way)
+  - Capítulo 7 - Developing RESTful Web Services
+    - Advantages of Express
+    - Serving APIs with Express
