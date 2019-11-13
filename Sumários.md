@@ -14,6 +14,7 @@
 - [Aula 14 - Sugestões para a realização do tabalho prático. ElasticSearch.](#aula-14---sugest%c3%b5es-para-a-realiza%c3%a7%c3%a3o-do-tabalho-pr%c3%a1tico-elasticsearch)
 - [Aula 15 - Aula prática](#aula-15---aula-pr%c3%a1tica)
 - [Aula 16 - Aula prática](#aula-16---aula-pr%c3%a1tica)
+- [Aula 17 - Aula prática](#aula-17---aula-pr%c3%a1tica)
 
 ---
 
@@ -609,6 +610,14 @@ _06-11-2019 (09:30/12h30 - G.0.13)_
 
 - Esclarecimentos relativos à realização da [1ª parte do trabalho prático](PI-1920-1-Trab-P1).
 - Aula prática .
+
+---
+
+# Aula 17 -  Aula prática
+
+_08-11-2019 (12:30/14h00 - G.0.08)_
+
+- Aula prática de apoio à realização da [1ª parte do trabalho prático](PI-1920-1-Trab-P1).
 
 ---
 
