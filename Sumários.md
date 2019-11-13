@@ -13,6 +13,7 @@
 - [Aula 13 - Módulos `request` e `http`. Aula prática](#aula-13---m%c3%b3dulos-request-e-http-aula-pr%c3%a1tica)
 - [Aula 14 - Sugestões para a realização do tabalho prático. ElasticSearch.](#aula-14---sugest%c3%b5es-para-a-realiza%c3%a7%c3%a3o-do-tabalho-pr%c3%a1tico-elasticsearch)
 - [Aula 15 - Aula prática](#aula-15---aula-pr%c3%a1tica)
+- [Aula 16 - Aula prática](#aula-16---aula-pr%c3%a1tica)
 
 ---
 
@@ -587,7 +588,7 @@ _25-10-2019 (12:30/14h00 - G.0.08)_
 
 **Recursos**
 
-- [Código da aula](https://github.com/isel-leic-pi/PI-1920i-LI52D/commit/8b3aa8e9610b4be88fcdc49d20901c8e51348887)
+- [Código da aula](https://github.com/isel-leic-pi/PI-1920i-LI52D/commit/3c4e0f90cd61782e1db2a720c50865b06bff89d7)
 - ElasticSearch
   - [Getting started with Elasticsearch](https://www.elastic.co/guide/en/elasticsearch/reference/current/getting-started.html)
   - [REST API](https://www.elastic.co/guide/en/elasticsearch/reference/current/rest-apis.html)
@@ -596,9 +597,18 @@ _25-10-2019 (12:30/14h00 - G.0.08)_
 
 # Aula 15 -  Aula prática
 
-_23-10-2019 (09:30/12h30 - G.0.13)_
+_30-10-2019 (09:30/12h30 - G.0.13)_
 
 - Aula prática de apoio à realização da [1ª parte do trabalho prático](PI-1920-1-Trab-P1).
+
+---
+
+# Aula 16 - Aula prática
+
+_06-11-2019 (09:30/12h30 - G.0.13)_
+
+- Esclarecimentos relativos à realização da [1ª parte do trabalho prático](PI-1920-1-Trab-P1).
+- Aula prática .
 
 ---
 
