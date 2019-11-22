@@ -16,6 +16,7 @@
 - [Aula 16 - Aula prática](#aula-16---aula-pr%c3%a1tica)
 - [Aula 17 - Aula prática](#aula-17---aula-pr%c3%a1tica)
 - [Aula 18 - Módulo Express](#aula-18---m%c3%b3dulo-express)
+- [Aula 19 - Promises](#aula-19---promises)
 
 ---
 
@@ -682,3 +683,48 @@ _13-11-2019 (09:30/12h30 - G.0.13)_
   - Capítulo 7 - Developing RESTful Web Services
     - Advantages of Express
     - Serving APIs with Express
+
+---
+
+# Aula 19 - Promises
+
+_15-11-2019 (12:30/14h00 - G.0.08)_
+
+- Modelos assíncronos:
+  1. _callback_ `(err, data) => {...}` -- `err` e `data` traduzem os 2 casos de _sucesso_ ou _falha_.
+  2. `EventEmitters` usam dois eventos distintos `.on('error')` e `.on('data')`.
+  3. `Promise` é um objecto que encapsula os dois possíveis resultados: _sucesso_ ou _falha_
+  4. `async` / `await` -- semelhante ao idioma síncrono.
+
+- Uma `Promise` pode:
+  - ser concluída com sucesso (`resolved`) ou falha (`rejected`)
+  - adicionar um callback a cada caso através de `.then()` ou `.catch()`
+  - ter um dos 3 estados: `pending`, `resolved`, ou  `rejected`
+- Interface de `Promise`
+  - Função construtora: `new Promise( /* executor */ function(resolve, reject) { ... } )`
+  - Criação de uma Promise resolvida: `Promise.resolve`
+  - Criação de uma Promise rejeitada: `Promise.reject`
+  - Criação de uma Promise que se resolve quando todas as promises passadas como argumento estiverem resolvidas: `Promise.all()` ret
+
+- `async` / `await` -- construção da linguagem que permite ter uma chamada assíncrona, escrita num idioma semelhante ao síncrono.
+  - O código que fica a seguir a um `await` é executado na continuação da Promise
+  - `await`só pode ser chamado em funções `async`
+
+- Exemplo prático
+  - Modo assíncrono com callback
+  - Modo assíncrono com `Promise`
+  - Modelo assíncrono com `async/await`
+
+---
+
+**Recursos**
+
+- [Código da aula](https://github.com/isel-leic-pi/PI-1920i-LI52D/commit/ba0ca5a9aa7f2f3ac082906b4bc68e92082b7979)
+- [Promise](https://devdocs.io/javascript-promise/)
+- [Node.js 8 the right way (2nd Edition)](https://pragprog.com/book/jwnode2/node-js-8-the-right-way)
+  - Capítulo 7
+    - Simplifying Code Flows with Promises
+  - Capítulo 5 - Behavior-Driven Development with Mocha and Chai
+
+---
+
