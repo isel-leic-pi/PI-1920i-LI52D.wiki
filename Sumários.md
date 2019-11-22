@@ -17,6 +17,7 @@
 - [Aula 17 - Aula prática](#aula-17---aula-pr%c3%a1tica)
 - [Aula 18 - Módulo Express](#aula-18---m%c3%b3dulo-express)
 - [Aula 19 - Promises](#aula-19---promises)
+- [Aula 20 - Aula prática](#aula-20---aula-pr%c3%a1tica)
 
 ---
 
@@ -725,6 +726,14 @@ _15-11-2019 (12:30/14h00 - G.0.08)_
   - Capítulo 7
     - Simplifying Code Flows with Promises
   - Capítulo 5 - Behavior-Driven Development with Mocha and Chai
+
+---
+
+# Aula 20 - Aula prática
+
+_20-11-2019 (09:30/12h30 - LS1)_
+
+- Aula prática de apoio à realização da [2ª parte do trabalho prático](PI-1920-1-Trab-P2).
 
 ---
 
