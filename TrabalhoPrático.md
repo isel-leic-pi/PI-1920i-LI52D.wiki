@@ -11,7 +11,7 @@
 
 ### [Parte 2](PI-1920-2-Trab-P2&3#parte-2)
 
-- **Data limite de entrega da 2ª parte**: 02/12/2019 - 23h59m
+- **Data limite de entrega da 2ª parte**: 06/12/2019 - 23h59m
 - **Forma de entrega**: Criação de Tag <u>**Parte2**</u> no repositório do grupo.
 
 ---

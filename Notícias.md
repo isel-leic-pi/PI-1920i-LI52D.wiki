@@ -5,6 +5,7 @@ Todas as notícias da turma LI52D de PI são publicadas nesta página.
 - [N2 - Trabalho Prático - Parte 1](#n2---trabalho-pr%c3%a1tico---parte-1)
 - [N3 - Student Developer Pack - GitHub](#n3---student-developer-pack---github)
 - [N4 - Trabalho Prático - Partes 2 e 3](#n4---trabalho-pr%c3%a1tico---partes-2-e-3)
+- [N5 - Alteração da data de entrega da Parte 2 do trabalho prático](#n5---altera%c3%a7%c3%a3o-da-data-de-entrega-da-parte-2-do-trabalho-pr%c3%a1tico)
 
 ---
 
@@ -42,3 +43,11 @@ Toda a documentação do trabalho prático de PI deve ser criada no Wiki do repo
 <small>_15/11/2019_</small>
 
 Já está disponível o enunciado das [partes 2 e 3](PI-1920-2-Trab-P2&3) do trabalho prático.
+
+---
+
+# N5 - Alteração da data de entrega da Parte 2 do trabalho prático
+
+<small>_25/11/2019_</small>
+
+A data de entrega da Parte 2 do trabalho prático foi alterada para o dia 6/12/2019.
