@@ -19,6 +19,7 @@
 - [Aula 19 - Promises](#aula-19---promises)
 - [Aula 20 - Aula prática](#aula-20---aula-pr%c3%a1tica)
 - [Aula 21 - Linguagem HTML](#aula-21---linguagem-html)
+- [Aula 22 - Cascading Style Sheets](#aula-22---cascading-style-sheets)
 
 ---
 
@@ -740,7 +741,7 @@ _20-11-2019 (09:30/12h30 - LS1)_
 
 # Aula 21 - Linguagem HTML
 
-_22-05-2019 (20:00/23h00 - G.2.06)_
+_22-11-2019 (12:30/14h00 - G.0.08)_
 
 - _Hypertext Markup Language (HTML)_
   - Define a estrutura e significado (semântica) dos documentos
@@ -781,3 +782,48 @@ _22-05-2019 (20:00/23h00 - G.2.06)_
   - Capítulos 1 e 2.
 
 ---
+
+# Aula 22 - Cascading Style Sheets
+
+_27-11-2019 (09:30/12h30 - G.0.13)_
+
+- _Cascading Style Sheets (CSS)_
+  - Linguagem de apresentação para definir a aparência do conteúdo
+  - CSS: Regra, _Selector_, _Properties_ e _Values_
+  - Sintaxe: `selector { propriedade:valor; ...}`
+  - Seletores simples:
+    - Tipo (elemento): `p`
+    - Classe: `.someClass`
+    - Id: `#someId`
+    - Atributos: `[attr] [attr=value] [attr~=value] [attr|=value] [attr^=value] [attr$=value] [attr*=value]`
+  - Seletores Combinados
+    - Descendentes: `p span`
+    - Filhos: `p > span`
+  - Pseudo-classes
+    - `selector:pseudo-class`: `tr:nth-child(odd)` e `tr:nth-child(even)`
+
+  - _inline_, _internal_ e _external_ styles.
+  - Default styles. CSS resets e.g. Eric Meyer's reset
+
+---
+
+- Bootstrap
+  - *Framerowk* CSS e JavaScript para construção de web sites responsivos
+
+---
+**Recursos**
+
+- [Código da aula](https://github.com/isel-leic-pi/PI-1920i-LI52D/commit/142a48280e224be2e637a3ce22f487c4bc2093d5)
+- [Learn to Code HTML & CSS](https://learn.shayhowe.com/html-css/)
+  - Capítulos 3 e 4.
+- CSS
+  - [Selectors](https://devdocs.io/css/css_selectors)
+  - [BoxModel](https://devdocs.io/css/css_box_model/introduction_to_the_css_box_model)
+- [Css Zen Garden](http://www.csszengarden.com/)
+- Bootstrap
+  - [Documentação](https://getbootstrap.com/docs/4.3/getting-started/introduction/)
+  - [*Layout*](https://getbootstrap.com/docs/4.3/layout/overview/) 
+  - [Componentes](https://getbootstrap.com/docs/4.3/components/alerts/)
+
+---
+
