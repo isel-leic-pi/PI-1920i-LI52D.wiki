@@ -18,6 +18,7 @@
 - [Aula 18 - Módulo Express](#aula-18---m%c3%b3dulo-express)
 - [Aula 19 - Promises](#aula-19---promises)
 - [Aula 20 - Aula prática](#aula-20---aula-pr%c3%a1tica)
+- [Aula 21 - Linguagem HTML](#aula-21---linguagem-html)
 
 ---
 
@@ -737,3 +738,46 @@ _20-11-2019 (09:30/12h30 - LS1)_
 
 ---
 
+# Aula 21 - Linguagem HTML
+
+_22-05-2019 (20:00/23h00 - G.2.06)_
+
+- _Hypertext Markup Language (HTML)_
+  - Define a estrutura e significado (semântica) dos documentos
+  - Elementos, marcas (_Tags_) e Atributos
+  - Nós de texto
+  - Estrutura obrigatória de um Documento HTML:
+    - `<!DOCTYPE html>`
+    - `<html>`
+    - `<body>`
+    - `<head>`
+    - `<meta charset="utf-8">`
+  - _self-closing elements_: `<img>`, `<br>`, `<hr>`, etc
+  - Elementos para definição da estrutura e organização semântica: `<header>`, `<section>` `<article>`, `<aside>`, `<footer>`, `<nav>` etc.
+  - Elementos sem qualquer significado semântico. Apenas servem como contentores para aplicar estilo : `<div>` e `<span>`
+  - Criação de _hyperlinks_: 
+  
+  ```html 
+  <a href="http://shayhowe.com">Shay</a>
+  ```
+
+  - _Links_ absolutos e relativos
+
+  ``` html
+    <!-- Relative Url -->
+    <a href="about.html">About</a>
+
+    <!-- Absolute Url -->
+    <a href="http://www.google.com/">Google</a>
+
+  ```
+
+---
+**Recursos**
+
+- [Código da aula](https://github.com/isel-leic-pi/PI-1920i-LI52D/commit/1147b708c3f3a03d02d9869d1d9661e47ae56c76)
+
+- [Learn to Code HTML & CSS](https://learn.shayhowe.com/html-css/)
+  - Capítulos 1 e 2.
+
+---
