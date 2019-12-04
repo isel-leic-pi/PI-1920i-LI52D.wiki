@@ -20,6 +20,7 @@
 - [Aula 20 - Aula prática](#aula-20---aula-pr%c3%a1tica)
 - [Aula 21 - Linguagem HTML](#aula-21---linguagem-html)
 - [Aula 22 - Cascading Style Sheets](#aula-22---cascading-style-sheets)
+- [Aula 23 - JavaScript no browser. Document Object Model](#aula-23---javascript-no-browser-document-object-model)
 
 ---
 
@@ -825,5 +826,50 @@ _27-11-2019 (09:30/12h30 - G.0.13)_
   - [*Layout*](https://getbootstrap.com/docs/4.3/layout/overview/) 
   - [Componentes](https://getbootstrap.com/docs/4.3/components/alerts/)
 
+---
+
+# Aula 23 - JavaScript no browser. Document Object Model
+
+_29-11-2019 (12:30/14h00 - G.0.08)_
+
+- Document Object Model (DOM)
+  - Define a estrutura lógica, forma de acesso e manipulação de documentos.
+  - Obter elementos. `document`: 
+    - `document::getElementById()` e `document::querySelector()`
+  - `document.body`
+  - Propriedade DOM de manipulação de elementos: 
+    - `innerHtml` -- `String` com conteúdo HTML dos elementos descendentes
+    - `innerText` -- `String` com apenas com o texto (sem HTML) dos elementos descendentes
+  - Registo em eventos: `node.["on" + type] = callback`
+    - `onclick` - ocorre quando o utilizador clica na zona retangular que o nó ocupa
+    - `onload` - ocorre quando o nó e todos os recursos dependentes são  'carregados' pelo _browser_
+    - `window.onload` - ocorre quando toda a página é carregada (documento + recursos referênciados)
+
+    - Eventos DOM
+      - `Event` – _EventHandler_ and _EventListener_
+
+    ```javascript
+        interface EventTarget: Node {
+            void  addEventListener(String type, EventListener listener, bool Capture/Bubble);
+        }
+    ```
+
+    - Fases de propagação do evento: 
+      - 1º fase de captura: percorre a árvore desde a raiz até ao nó destinatário
+      - 2ª fase bubble: o inverso.
+
+    - `node.["on" + type] = callback` - regista evento no destinatário
+    - `Event.preventDefault()` - cancela a propagação do evento;
+    - `Event.stopPropagation()` - cancela o comportamento por omissão do evento;
+
+---
+
+**Recursos**
+
+- [Código da aula](https://github.com/isel-leic-pi/PI-1920i-LI52D/commit/123b70b761ed08c234849203d95e42b7663824cf)
+- DOM
+  - [Introduction](https://devdocs.io/dom/document_object_model/introduction)
+  - [DOM Events](https://devdocs.io/dom/document_object_model/events)
+  
 ---
 
