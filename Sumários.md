@@ -22,6 +22,7 @@
 - [Aula 22 - Cascading Style Sheets](#aula-22---cascading-style-sheets)
 - [Aula 23 - JavaScript no browser. Document Object Model](#aula-23---javascript-no-browser-document-object-model)
 - [Aula 24 - Fetch, Handlebars and Single Page Applications](#aula-24---fetch-handlebars-and-single-page-applications)
+- [Aula 25 - Reestruturação da aplicação cliente B4](#aula-25---reestrutura%c3%a7%c3%a3o-da-aplica%c3%a7%c3%a3o-cliente-b4)
 
 ---
 
@@ -938,3 +939,25 @@ _04-12-2019 (09:30/12h30 - G.0.13)_
 - [Single Page Applications](https://en.wikipedia.org/wiki/Single-page_application)
 
 ---
+
+# Aula 25 - Reestruturação da aplicação cliente B4
+
+_06-12-2019 (12:30/14h00 - G.0.08)_
+
+- Reestruturação da aplicação Web cliente B4 de modo a que o modo em cada estado as ações a realizar sejam:
+  1. Obter dados servidos (opcional)
+  2. Executar View Handlebars
+  3. Alterar DOM
+  4. Executar Script que depende do DOM criado em 3 (opcional)
+
+- Reestruturação do routing de cliente que corresponde à alteração de estados da página
+  - Cada rota/estado é definida por um objeto que tem 3 propriedades:
+    - `fetchData`: script de obtenção de dados da REST API
+    - `view`: função para execução da view com os dados obtidos do servidor e que produz a *string* HTML a inserir na página.
+    - `script`: função a executar após a alteração do DOM da página (tipicamente vai registar *handlers* de eventos nos objetos DOM criados)
+
+---
+
+**Recursos**
+
+- [Código da aula](https://github.com/isel-leic-pi/PI-1920i-LI52D/commit/b3ff9979b1bb3cc2c8c2dfddb67162864dcba7be)
