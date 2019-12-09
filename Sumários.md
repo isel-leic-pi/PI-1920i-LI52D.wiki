@@ -1,16 +1,16 @@
 - [Aula 01 - Apresentação. Linguagem JavaSCript. Introdução](#aula-01---apresenta%c3%a7%c3%a3o-linguagem-javascript-introdu%c3%a7%c3%a3o)
-- [Aula 02 - Linguagem JavaScript: Variáveis e *scope*, tipos primitivos e objetos](#aula-02---linguagem-javascript-vari%c3%a1veis-e-scope-tipos-primitivos-e-objetos)
-- [Aula 03 - Linguagem JavaScript: _Arrays_ e Funções](#aula-03---linguagem-javascript-arrays-e-fun%c3%a7%c3%b5es)
-- [Aula 04 - Linguagem JavaScript: Invocação e `this` em funções](#aula-04---linguagem-javascript-invoca%c3%a7%c3%a3o-e-this-em-fun%c3%a7%c3%b5es)
+- [Aula 02 - Linguagem JavaScript: Variáveis e scope, tipos primitivos e objetos](#aula-02---linguagem-javascript-vari%c3%a1veis-e-scope-tipos-primitivos-e-objetos)
+- [Aula 03 - Linguagem JavaScript: Arrays e Funções](#aula-03---linguagem-javascript-arrays-e-fun%c3%a7%c3%b5es)
+- [Aula 04 - Linguagem JavaScript: Invocação e this em funções](#aula-04---linguagem-javascript-invoca%c3%a7%c3%a3o-e-this-em-fun%c3%a7%c3%b5es)
 - [Aula 05 - Linguagem JavaScript: Protótipos de funções](#aula-05---linguagem-javascript-prot%c3%b3tipos-de-fun%c3%a7%c3%b5es)
 - [Aula 06 - Node.js: Introdução](#aula-06---nodejs-introdu%c3%a7%c3%a3o)
-- [Aula 07 - Node.js: Módulo `fs`e objeto `process`. Criação de módulos](#aula-07---nodejs-m%c3%b3dulo-fse-objeto-process-cria%c3%a7%c3%a3o-de-m%c3%b3dulos)
+- [Aula 07 - Node.js: Módulo fse objeto process. Criação de módulos](#aula-07---nodejs-m%c3%b3dulo-fse-objeto-process-cria%c3%a7%c3%a3o-de-m%c3%b3dulos)
 - [Aula 08 - Node.js: Networking](#aula-08---nodejs-networking)
 - [Aula 09 - NPM. Módulo Mocha. World Wide Web](#aula-09---npm-m%c3%b3dulo-mocha-world-wide-web)
 - [Aula 10 - URIs. Protocolo HTTP (Introdução)](#aula-10---uris-protocolo-http-introdu%c3%a7%c3%a3o)
 - [Aula 11 - Protocolo HTTP. Desenho de uma Web API com os princípios REST](#aula-11---protocolo-http-desenho-de-uma-web-api-com-os-princ%c3%adpios-rest)
 - [Aula 12 - Participação dos alunos no Pitch Bootcamp X](#aula-12---participa%c3%a7%c3%a3o-dos-alunos-no-pitch-bootcamp-x)
-- [Aula 13 - Módulos `request` e `http`. Aula prática](#aula-13---m%c3%b3dulos-request-e-http-aula-pr%c3%a1tica)
+- [Aula 13 - Módulos request e http. Aula prática](#aula-13---m%c3%b3dulos-request-e-http-aula-pr%c3%a1tica)
 - [Aula 14 - Sugestões para a realização do tabalho prático. ElasticSearch.](#aula-14---sugest%c3%b5es-para-a-realiza%c3%a7%c3%a3o-do-tabalho-pr%c3%a1tico-elasticsearch)
 - [Aula 15 - Aula prática](#aula-15---aula-pr%c3%a1tica)
 - [Aula 16 - Aula prática](#aula-16---aula-pr%c3%a1tica)
@@ -21,6 +21,7 @@
 - [Aula 21 - Linguagem HTML](#aula-21---linguagem-html)
 - [Aula 22 - Cascading Style Sheets](#aula-22---cascading-style-sheets)
 - [Aula 23 - JavaScript no browser. Document Object Model](#aula-23---javascript-no-browser-document-object-model)
+- [Aula 24 - Fetch, Handlebars and Single Page Applications](#aula-24---fetch-handlebars-and-single-page-applications)
 
 ---
 
@@ -873,3 +874,67 @@ _29-11-2019 (12:30/14h00 - G.0.08)_
   
 ---
 
+# Aula 24 - Fetch, Handlebars and Single Page Applications
+
+_04-12-2019 (09:30/12h30 - G.0.13)_
+
+- Fetch API
+  - Interface assíncrona baseada em Promises para obter recursos da rede
+  - Disponível em todos os web browsers (atuais), através da função global `fetch()` presente no objeto global
+  - Utilização básica:
+
+  ```javascript
+  fetch('http://localhost:1904/bundles')
+    .then(function(response) {
+      return response.json();
+    })
+    .then(function(bundles) {
+      console.log(JSON.stringify(bundles));
+    });
+  ```
+
+---
+
+- Handlebars
+  - **handlebars** _semantic templates_
+     1. `const handlebars = require('handlebars')`
+     2. `const template = handlebars.compile(source)`
+     3. `const html = template(data)`
+  - `data` -- **objecto contexto** -- referência na _view_ através de `{{.}}`
+  - Instruções de controlo de fluxo na _view handlebars_ : 
+    - `{{#each property-array}} … {{/each}}`
+    - `{{#if }} ...{{else }}`
+
+---
+
+- Single Page Application
+  - Aplicação Web que interage com o utilizador reescrevendo o conteúdo da página corrente, em vez de carregar novas páginas do servidos (modelo de interação tradicional)
+  - Vantagens:
+    - Não interrompe a experiência de utilização entre páginas (estados), tornando-a semelhante às aplicações *desktop*
+    - Melhor/menor utilização da rede
+  - Todos os recursos (HTML, CSS e JavaSCript) são carregados com a página inicial (e única)
+  - O estado corrente da página é definido pelo hash do URI da página, que é alterado em cada trasição de estado.
+
+---
+
+- Criação de uma SPA para a aplicação B4
+  - Servidor com duas responsabilidades:
+    - Atendimento dos endpoints da REST API
+    - Disponibilização de recursos estáticos que serão carregados e interpretados pelo cliente Web Browser: HTML, CSS e JavaScript (de cliente)
+  - Aplicação cliente:
+    - Recursos presentes na pasta `public` do servidor
+    - Utilização da API fetch para obter dados da API REST
+    - Templates handlebars para transformar os dados obtidos em HTML
+    - Registo no evento `hashchange` para reagir a alterações do estado da página.
+
+---
+
+**Recursos**
+
+- [Código da aula](https://github.com/isel-leic-pi/PI-1920i-LI52D/commit/492b0e8411b8e6f995a3cc2f1d75d78577f24cd8)
+- [Handlebars](https://handlebarsjs.com/)
+- [Fetch API](https://devdocs.io/dom/fetch_api)
+  - [Utilização do Fetch](https://devdocs.io/dom/fetch_api/using_fetch)
+- [Single Page Applications](https://en.wikipedia.org/wiki/Single-page_application)
+
+---
