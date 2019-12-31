@@ -6,6 +6,7 @@ Todas as notícias da turma LI52D de PI são publicadas nesta página.
 - [N3 - Student Developer Pack - GitHub](#n3---student-developer-pack---github)
 - [N4 - Trabalho Prático - Partes 2 e 3](#n4---trabalho-pr%c3%a1tico---partes-2-e-3)
 - [N5 - Alteração da data de entrega da Parte 2 do trabalho prático](#n5---altera%c3%a7%c3%a3o-da-data-de-entrega-da-parte-2-do-trabalho-pr%c3%a1tico)
+- [N6 - Exames de semestres anteriores](#n6---exames-de-semestres-anteriores)
 
 ---
 
@@ -51,3 +52,10 @@ Já está disponível o enunciado das [partes 2 e 3](PI-1920-2-Trab-P2&3) do tra
 <small>_25/11/2019_</small>
 
 A data de entrega da Parte 2 do trabalho prático foi alterada para o dia 6/12/2019.
+
+
+# N6 - Exames de semestres anteriores
+
+<small>_31/12/2019_</small>
+
+Estão disponíveis [aqui](docs/PIExams.zip) uma compilação de testes de semestres anteriores.
