@@ -25,9 +25,9 @@ Para cada funcionalidade da aplicação disponibilizado pela API, deve ser defin
 
 Resumo dos artefactos a submeter na entrega:
 
-* Directoria node.js com a aplicação CIBORG
+* Diretoria node.js com a aplicação CIBORG
 * Wiki com a documentação da API da aplicação CIBORG
-* Projecto Postman de validação da API da aplicação CIBORG
+* Projeto Postman de validação da API da aplicação CIBORG
 
 **Data limite de entrega da 1ª parte: 11/11/2018-23h59**.
 
