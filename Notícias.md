@@ -8,6 +8,7 @@ Todas as notícias da turma LI52D de PI são publicadas nesta página.
 - [N5 - Alteração da data de entrega da Parte 2 do trabalho prático](#n5---altera%c3%a7%c3%a3o-da-data-de-entrega-da-parte-2-do-trabalho-pr%c3%a1tico)
 - [N6 - Exames de semestres anteriores](#n6---exames-de-semestres-anteriores)
 - [N7 - Exame de Época Especial](#n7---exame-de-%c3%89poca-especial)
+- [N8 - Calendário de discussões de PI](#n8---calend%c3%a1rio-de-discuss%c3%b5es-de-pi)
 
 ---
 
@@ -65,3 +66,9 @@ Estão disponíveis [aqui](docs/PIExams.zip) uma compilação de testes de semes
 <small>_18/02/2020_</small>
 
 Já estão disponíveis as [regras de avaliação](Avaliação#EE) e o [enunciado da componente prática](PI-1920-1-Trab-EE) do exame de época especial.
+
+# N8 - Calendário de discussões de PI
+
+<small>_20/02/2020_</small>
+
+Já está disponível o [calendário de discussões](CalendárioDiscussões) de PI.
